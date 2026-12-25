@@ -156,16 +156,22 @@
     }
 
     .card {
-      background:
-         linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
-         url("./images/khung-mon.png") center / cover no-repeat;
-      border: 12px solid transparent; border-image: url("./images/khung-mon.png") 30 round;
-      border-radius: var(--radius);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
-    }
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.card-banner {
+  min-height: 76px;
+  padding: 10px 14px 10px 118px; /* chừa chỗ cho cụm chai bia bên trái */
+  display: flex;
+  align-items: center;
+  background: url("./images/khung-mon.png") left center / auto 100% no-repeat;
+}
 
     .card img {
       width: 100%;
