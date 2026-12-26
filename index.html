@@ -36,9 +36,7 @@
 
     header {
   position: relative;
-  background:
-    linear-gradient(135deg, rgba(0, 58, 122, 0.78), rgba(0, 86, 179, 0.68) 55%, rgba(14, 165, 233, 0.72)),
-    url("./images/header-bg.jpg") center / cover no-repeat;
+  background: url("./images/header-bg.jpg") center / cover no-repeat;
   color: #fff;
   padding: 28px 16px 24px;
   text-align: center;
@@ -47,8 +45,8 @@
 
     header .badge {
       display: inline-block;
-      background: rgba(255, 255, 255, 0.18);
-      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(15, 23, 42, 0.45);
+      border-color: rgba(255, 255, 255, 0.55);
       padding: 4px 12px;
       border-radius: 999px;
       font-size: 12px;
@@ -58,16 +56,18 @@
     }
 
     header h1 {
-      margin: 0;
-      font-size: clamp(26px, 5vw, 38px);
-      letter-spacing: 0.03em;
-    }
+       margin: 0;
+       font-size: clamp(26px, 5vw, 38px);
+       letter-spacing: 0.03em;
+       text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+}
 
     header p {
       margin: 8px 0 0;
       opacity: 0.92;
-      font-size: 20px;
-    }
+      font-size: 16px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+}
 
     .toolbar {
       position: sticky;
