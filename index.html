@@ -108,7 +108,7 @@ header p {
 
 @media (max-width: 600px) {
   header {
-    background-size: cover;
+    background-size: 100% auto;
     background-position: center top;
     min-height: 140px;
     padding: 22px 12px;
@@ -366,10 +366,16 @@ header p {
 </head>
 <body>
   <header>
-    <div class="badge">Menu tham khảo • Chỉ xem</div>
-    <h1>TIẾN BẠCH TUỘC</h1>
-    <p>Hải sản tươi sống &amp; Bia lạnh • Chúc Mừng Năm Mới</p>
-  </header>
+  <img
+    class="header-bg-img"
+    src="./images/header-bg.jpg"
+    alt="Banner Tiến Bạch Tuộc"
+    onerror="this.style.display='none'"
+  />
+  <div class="badge">Menu tham khảo • Chỉ xem</div>
+  <h1>TIẾN BẠCH TUỘC</h1>
+  <p>Hải sản tươi sống &amp; Bia lạnh • Chúc Mừng Năm Mới</p>
+</header>
 
   <div class="toolbar">
     <div class="toolbar-inner">
